@@ -92,10 +92,12 @@
     if (emptyState) emptyState.hidden = visibleSlugs.length !== 0;
 
     if (resultInfo) {
-      var total = 5;
+      var allSlugs = {};
+      for (var t = 0; t < items.length; t++) allSlugs[items[t].getAttribute("data-article")] = true;
+      var total = Object.keys(allSlugs).length;
       var label = cat === "all" ? "전체" : ({ policy: "정책·지원금", pension: "연금·일자리", health: "건강·돌봄", local: "우리동네·생활" })[cat];
       if (cat === "all" && !q) {
-        resultInfo.textContent = "창간호 기사 " + total + "편을 모두 보여 드립니다.";
+        resultInfo.textContent = "전체 기사 " + total + "편을 모두 보여 드립니다.";
       } else {
         var cond = [];
         if (cat !== "all") cond.push("섹션 ‘" + label + "’");
