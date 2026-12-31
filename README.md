@@ -5,7 +5,7 @@
 - **제호**: 백세수첩
 - **슬로건**: 50+ 어른과 4050 자녀가 꺼내 보는 생활정책 · 복지 · 건강 수첩
 - **창간호**: 2026년 12월 31일 (창간호 · 제1호)
-- **라이브 주소**: https://seochanghee113-eng.github.io/baekse-note/
+- **라이브 주소**: https://baeksenote.p-e.kr/
 - **제보·문의**: zuvor79@naver.com
 
 > 본 사이트는 「신문 등의 진흥에 관한 법률」상 등록된 인터넷신문이 아닌, 개인이 운영하는 시니어·복지·생활정책 디지털 웹진입니다.
@@ -30,7 +30,8 @@ baekse-note/
 │   └── img/                       # 기사별 도표 (1000×560 PNG 5장)
 ├── rss.xml
 ├── sitemap.xml
-└── robots.txt
+├── robots.txt
+└── CNAME                          # 커스텀 도메인 baeksenote.p-e.kr (삭제 금지)
 ```
 
 ## 주요 기능
@@ -66,7 +67,7 @@ baekse-note/
 
 ## 배포
 
-GitHub 저장소 `seochanghee113-eng/baekse-note`의 `main` 브랜치 루트를 GitHub Pages로 게시합니다.
+GitHub 저장소 `seochanghee113-eng/baekse-note`의 `main` 브랜치 루트를 GitHub Pages로 게시합니다. 커스텀 도메인 `https://baeksenote.p-e.kr/`는 루트의 `CNAME` 파일(`baeksenote.p-e.kr`)과 DNS CNAME 레코드(`baeksenote.p-e.kr` → `seochanghee113-eng.github.io`)로 연결되어 있으며, `CNAME` 파일은 삭제하거나 수정하지 않습니다.
 
 ```bash
 git add .

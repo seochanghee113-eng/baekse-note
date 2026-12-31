@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>백세수첩</title>
-    <link>https://seochanghee113-eng.github.io/baekse-note/</link>
-    <atom:link href="https://seochanghee113-eng.github.io/baekse-note/rss.xml" rel="self" type="application/rss+xml"/>
+    <link>https://baeksenote.p-e.kr/</link>
+    <atom:link href="https://baeksenote.p-e.kr/rss.xml" rel="self" type="application/rss+xml"/>
     <description>50+ 어른과 4050 자녀가 꺼내 보는 생활정책 · 복지 · 건강 수첩</description>
     <language>ko</language>
     <copyright>© 2026 백세수첩 편집부</copyright>
     <managingEditor>zuvor79@naver.com (백세수첩 편집부)</managingEditor>
     <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
     <image>
-      <url>https://seochanghee113-eng.github.io/baekse-note/assets/og-cover.png</url>
+      <url>https://baeksenote.p-e.kr/assets/og-cover.png</url>
       <title>백세수첩</title>
-      <link>https://seochanghee113-eng.github.io/baekse-note/</link>
+      <link>https://baeksenote.p-e.kr/</link>
     </image>
     <item>
       <title>2027년 1월부터 달라지는 4대보험·고용보험 핵심 숫자 정리</title>
-      <link>https://seochanghee113-eng.github.io/baekse-note/articles/2027-four-insurance-numbers.html</link>
-      <guid isPermaLink="true">https://seochanghee113-eng.github.io/baekse-note/articles/2027-four-insurance-numbers.html</guid>
+      <link>https://baeksenote.p-e.kr/articles/2027-four-insurance-numbers.html</link>
+      <guid isPermaLink="true">https://baeksenote.p-e.kr/articles/2027-four-insurance-numbers.html</guid>
       <category>정책·지원금</category>
       <dc:creator>백세수첩 편집부</dc:creator>
       <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
@@ -25,8 +25,8 @@
     </item>
     <item>
       <title>부모님 장기요양등급 신청 5단계 — 처음 준비할 때 꼭 확인할 것</title>
-      <link>https://seochanghee113-eng.github.io/baekse-note/articles/long-term-care-5-steps.html</link>
-      <guid isPermaLink="true">https://seochanghee113-eng.github.io/baekse-note/articles/long-term-care-5-steps.html</guid>
+      <link>https://baeksenote.p-e.kr/articles/long-term-care-5-steps.html</link>
+      <guid isPermaLink="true">https://baeksenote.p-e.kr/articles/long-term-care-5-steps.html</guid>
       <category>건강·돌봄</category>
       <dc:creator>백세수첩 편집부</dc:creator>
       <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
@@ -34,8 +34,8 @@
     </item>
     <item>
       <title>2027년 국민연금·노인일자리, 꼭 챙겨야 할 일정과 변화</title>
-      <link>https://seochanghee113-eng.github.io/baekse-note/articles/2027-nps-senior-jobs.html</link>
-      <guid isPermaLink="true">https://seochanghee113-eng.github.io/baekse-note/articles/2027-nps-senior-jobs.html</guid>
+      <link>https://baeksenote.p-e.kr/articles/2027-nps-senior-jobs.html</link>
+      <guid isPermaLink="true">https://baeksenote.p-e.kr/articles/2027-nps-senior-jobs.html</guid>
       <category>연금·일자리</category>
       <dc:creator>백세수첩 편집부</dc:creator>
       <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
@@ -43,8 +43,8 @@
     </item>
     <item>
       <title>연말에 놓치기 쉬운 절세·복지 혜택과 1월 새해 체크리스트</title>
-      <link>https://seochanghee113-eng.github.io/baekse-note/articles/year-end-tax-new-year-checklist.html</link>
-      <guid isPermaLink="true">https://seochanghee113-eng.github.io/baekse-note/articles/year-end-tax-new-year-checklist.html</guid>
+      <link>https://baeksenote.p-e.kr/articles/year-end-tax-new-year-checklist.html</link>
+      <guid isPermaLink="true">https://baeksenote.p-e.kr/articles/year-end-tax-new-year-checklist.html</guid>
       <category>정책·지원금</category>
       <dc:creator>백세수첩 편집부</dc:creator>
       <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
@@ -52,8 +52,8 @@
     </item>
     <item>
       <title>겨울 한파·독감 시기, 50+ 어른을 위한 생활안전 수칙 7가지</title>
-      <link>https://seochanghee113-eng.github.io/baekse-note/articles/winter-cold-flu-safety-7.html</link>
-      <guid isPermaLink="true">https://seochanghee113-eng.github.io/baekse-note/articles/winter-cold-flu-safety-7.html</guid>
+      <link>https://baeksenote.p-e.kr/articles/winter-cold-flu-safety-7.html</link>
+      <guid isPermaLink="true">https://baeksenote.p-e.kr/articles/winter-cold-flu-safety-7.html</guid>
       <category>우리동네·생활</category>
       <dc:creator>백세수첩 편집부</dc:creator>
       <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
