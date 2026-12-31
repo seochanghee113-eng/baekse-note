@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>백세수첩</title>
+    <link>https://seochanghee113-eng.github.io/baekse-note/</link>
+    <atom:link href="https://seochanghee113-eng.github.io/baekse-note/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>50+ 어른과 4050 자녀가 꺼내 보는 생활정책 · 복지 · 건강 수첩</description>
+    <language>ko</language>
+    <copyright>© 2026 백세수첩 편집부</copyright>
+    <managingEditor>zuvor79@naver.com (백세수첩 편집부)</managingEditor>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <image>
+      <url>https://seochanghee113-eng.github.io/baekse-note/assets/og-cover.png</url>
+      <title>백세수첩</title>
+      <link>https://seochanghee113-eng.github.io/baekse-note/</link>
+    </image>
+    <item>
+      <title>2027년 1월부터 달라지는 4대보험·고용보험 핵심 숫자 정리</title>
+      <link>https://seochanghee113-eng.github.io/baekse-note/articles/2027-four-insurance-numbers.html</link>
+      <guid isPermaLink="true">https://seochanghee113-eng.github.io/baekse-note/articles/2027-four-insurance-numbers.html</guid>
+      <category>정책·지원금</category>
+      <dc:creator>백세수첩 편집부</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>2027년 1월 1일부터 실업급여 고용보험료율이 1.8%에서 2.0%(근로자·사업주 각 1.0%)로 오르고, 가입 기준은 월 보수 80만 원 이상으로 바뀝니다. 월 보수 300만 원 직장인의 4대보험은 291,521원에서 302,841원으로, 월 11,320원 더 늘어납니다. 건강보험료율은 7.19%로 동결입니다.</description>
+    </item>
+    <item>
+      <title>부모님 장기요양등급 신청 5단계 — 처음 준비할 때 꼭 확인할 것</title>
+      <link>https://seochanghee113-eng.github.io/baekse-note/articles/long-term-care-5-steps.html</link>
+      <guid isPermaLink="true">https://seochanghee113-eng.github.io/baekse-note/articles/long-term-care-5-steps.html</guid>
+      <category>건강·돌봄</category>
+      <dc:creator>백세수첩 편집부</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>신청 → 방문조사 → 등급판정 → 결과 통지 → 이용계약. 국민건강보험공단 공식 절차와 준비 서류, 본인부담금(재가 15%·시설 20%), 파킨슨·중증치매 산정특례를 정리했습니다.</description>
+    </item>
+    <item>
+      <title>2027년 국민연금·노인일자리, 꼭 챙겨야 할 일정과 변화</title>
+      <link>https://seochanghee113-eng.github.io/baekse-note/articles/2027-nps-senior-jobs.html</link>
+      <guid isPermaLink="true">https://seochanghee113-eng.github.io/baekse-note/articles/2027-nps-senior-jobs.html</guid>
+      <category>연금·일자리</category>
+      <dc:creator>백세수첩 편집부</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>국민연금 보험료율이 9.5%에서 10%로 오르고, 기초연금은 4월부터 소득 구간별 차등 지급(하위 30% 월 38만 원), 노인일자리는 역대 최대 130만 개로 늘어납니다. 군복무·출산 크레딧, 18세 첫 보험료 지원, 참여 신청 일정까지 정리했습니다.</description>
+    </item>
+    <item>
+      <title>연말에 놓치기 쉬운 절세·복지 혜택과 1월 새해 체크리스트</title>
+      <link>https://seochanghee113-eng.github.io/baekse-note/articles/year-end-tax-new-year-checklist.html</link>
+      <guid isPermaLink="true">https://seochanghee113-eng.github.io/baekse-note/articles/year-end-tax-new-year-checklist.html</guid>
+      <category>정책·지원금</category>
+      <dc:creator>백세수첩 편집부</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>연금저축·IRP 세액공제 900만 원, 고향사랑기부제와 2027년 지방우대 개편, 2027년 1월 15일 연말정산 간소화 서비스 개통, 1월 19일 일괄제공 동의까지 정리했습니다.</description>
+    </item>
+    <item>
+      <title>겨울 한파·독감 시기, 50+ 어른을 위한 생활안전 수칙 7가지</title>
+      <link>https://seochanghee113-eng.github.io/baekse-note/articles/winter-cold-flu-safety-7.html</link>
+      <guid isPermaLink="true">https://seochanghee113-eng.github.io/baekse-note/articles/winter-cold-flu-safety-7.html</guid>
+      <category>우리동네·생활</category>
+      <dc:creator>백세수첩 편집부</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>한랭질환 신고 환자 66명 중 65세 이상이 57.6%. 질병관리청·행정안전부 공식 안내를 바탕으로 한파, 빙판길, 독감, 저체온증을 막는 7가지 수칙을 정리했습니다.</description>
+    </item>
+  </channel>
+</rss>

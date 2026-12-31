@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seochanghee113-eng.github.io/baekse-note/sitemap.xml
